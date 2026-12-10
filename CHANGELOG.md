@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) a
 - Aligns the Android App Feedback screenshot when the soft keyboard is open, and keeps it in place when the keyboard opens or closes inside App Feedback [RDMR-1918](https://outsystemsrd.atlassian.net/browse/RDMR-1918)
 - Fixes missing iOS privacy manifest entries for App Feedback's voice note, screenshot, message, user ID and diagnostic data [RDMR-1081](https://outsystemsrd.atlassian.net/browse/RDMR-1081)
 - Fixes App Feedback crashing when tapping the microphone in iOS apps that use scenes, such as apps built with Cordova-iOS 8
+- Fixes App Feedback audio playback on Android: the stop button turns back into play when playback ends or fails, playback uses the media stream, and audio errors are logged under the `OSAppFeedback` tag [RDMR-1133](https://outsystemsrd.atlassian.net/browse/RDMR-1133)
 
 ## [2.6.0]
 ### Additions
