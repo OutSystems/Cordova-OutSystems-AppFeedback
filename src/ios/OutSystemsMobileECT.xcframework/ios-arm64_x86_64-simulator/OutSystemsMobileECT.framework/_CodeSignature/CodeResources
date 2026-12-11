@@ -86,11 +86,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Vf1Yqdisqr9d+s/mSx0j/+nwsj0=
+		AKpuJStPlsbcFfCgHELtDnpC1P4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		v4cvJXri1y/2LZ+ZOL7DXBkVY5k=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		Fg1EgZQ5rNKZz71XFkPhkKy2Opk=
 		</data>
 		<key>alert_microphone_roundedwhitebg.png</key>
 		<data>
@@ -408,6 +412,13 @@
 			<key>hash2</key>
 			<data>
 			0lcB8sYENos4Wu9eEexKwb68rfQPM1HNFLj00w7KYX8=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			GyKiHk4DHiqXvUnfH96cDpcNovur5uBEsYpNza8QlAA=
 			</data>
 		</dict>
 		<key>alert_microphone_roundedwhitebg.png</key>
