@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) a
 
 ### Fixes
 - Fixes App Feedback being unavailable on Android apps built with R8 (minifyEnabled) [RDMR-1703](https://outsystemsrd.atlassian.net/browse/RDMR-1703)
+- Fixes App Feedback screenshot being shifted up on edge-to-edge Android apps; the uploaded screenshot no longer includes the areas behind the status and navigation bars, so it is smaller than the reported viewport size [RDMR-1132](https://outsystemsrd.atlassian.net/browse/RDMR-1132)
 
 ## [2.6.0]
 ### Additions
