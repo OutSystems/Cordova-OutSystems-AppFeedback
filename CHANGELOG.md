@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) a
 - Fixes device orientation not being unlocked after using App Feedback on iOS [RDMR-1134](https://outsystemsrd.atlassian.net/browse/RDMR-1134)
 - Fixes App Feedback screenshot being stretched after rotating the device or resizing the window on iOS [RDMR-1082](https://outsystemsrd.atlassian.net/browse/RDMR-1082)
 - Fixes App Feedback being unavailable on Android apps built with R8 (minifyEnabled) [RDMR-1703](https://outsystemsrd.atlassian.net/browse/RDMR-1703)
+- Fixes App Feedback toolbar controls overlapping the home indicator, notch and rounded corners on iOS [RDMR-1083](https://outsystemsrd.atlassian.net/browse/RDMR-1083)
 - Fixes App Feedback screenshot being shifted up on edge-to-edge Android apps; the uploaded screenshot no longer includes the areas behind the status and navigation bars, so it is smaller than the reported viewport size [RDMR-1132](https://outsystemsrd.atlassian.net/browse/RDMR-1132)
 - Aligns the Android App Feedback screenshot when the soft keyboard is open, and keeps it in place when the keyboard opens or closes inside App Feedback [RDMR-1918](https://outsystemsrd.atlassian.net/browse/RDMR-1918)
 - Fixes missing iOS privacy manifest entries for App Feedback's voice note, screenshot, message, user ID and diagnostic data [RDMR-1081](https://outsystemsrd.atlassian.net/browse/RDMR-1081)
